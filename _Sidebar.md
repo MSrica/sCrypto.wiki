@@ -1,5 +1,5 @@
 sCrypto Wiki
 
 * [Home](https://github.com/MSrica/sCrypto/wiki)
-* Work planning
+* [Work planning](https://github.com/MSrica/sCrypto/wiki/Work-planning)
 * Taapi
