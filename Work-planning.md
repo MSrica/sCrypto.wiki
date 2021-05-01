@@ -1,3 +1,11 @@
+# General information
+The goal is to create a bot that trades cryptocurrency while profiting. The bot needs to:
+* communicate with the user database
+* communicate with the trades history database
+* have an intuitive graphical user interface 
+
+The rquirements are not fixed, they are constantly adjusting, but that is solved by using WBS and PERT diagrams mentioned below.
+
 # WBS
 A work-breakdown structure (WBS) in project management and systems engineering, is a deliverable-oriented breakdown of a project into smaller components. A work breakdown structure is a key project deliverable that organizes the team's work into manageable sections. It is greatly helpful for future references and addition or removal of certain ideas from the project. It is also very helpful when building a PERT diagram down the line. 
 
