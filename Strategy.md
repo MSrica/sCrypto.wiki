@@ -8,4 +8,21 @@ After getting converted parameters, it is time to make API request.
 
 ## TAAPI.IO
 
-In order to run TAIndicatorRequest (TaapiAPI..) (which uses NodeJS to run ), we must use process builder
+In order to run TAIndicatorRequest (TaapiAPI..) (which uses NodeJS to run), we must use process builder, set its parameters to run "node" command and then run [index.js](https://github.com/MSrica/sCrypto/blob/strategy/src/test/resources/taapi_api/index.js) which then starts the process that executes the request.
+
+```
+ProcessBuilder pb = new ProcessBuilder();
+pb.command("node", "./src/test/resources/taapi_api/index.js",endpoint,currency,interval);
+Process proces = pb.inheritIO().start();
+```
+
+For now, the data is logged to "/results.txt".
+
+## binance-java-api
+
+Executing binance-java-api request is far more easier:
+
+```
+CandlesticksCache candlestickRaw = new CandlesticksCache(convertedData.tradingPairB, intervalB);
+```
+
