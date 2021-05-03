@@ -27,11 +27,6 @@ The minimum requirement for a POM are the following:
 
 After the minimum requirement, we have project inheritance part where we include our "dependencies", plugin's list, plugin's configurations and resources.
  
-
-
-# Usage
-The reason why we choose to work with Maven is so our building tree can be as clean as possible as shown below.
-
 ```
 <dependency>
     <groupId>com.binance.api</groupId>
@@ -45,5 +40,13 @@ The reason why we choose to work with Maven is so our building tree can be as cl
     <scope>test</scope>
 </dependency>
 ```
+
+# Usage
+The reason why we choose to work with Maven is so our building tree can be as clean as possible as shown below.
+
+<p align="center">
+    <img src="https://github.com/MSrica/sCrypto/blob/main/documentation/pictures/sCrypto_tree.png" width="400">
+</p>
+
 
 Also it saved us a lot of work including binance-api and JavaFX modules by just adding them to the our project POM.XML file. Furthermore, when executing a task or goal, Maven looks for the POM in the current directory. It reads the POM, gets the needed configuration information, then executes the goal.
