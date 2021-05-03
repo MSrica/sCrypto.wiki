@@ -14,12 +14,23 @@ The minimum requirement for a POM are the following:
 * modelVersion - set to 4.0.0
 * groupId - the id of the project's group
 * artifactId - the id of the artifact (project)
-* version - the version of the artifact under the specified group  
-![](https://github.com/MSrica/sCrypto/blob/main/documentation/pictures/pom1.png)  
-After the minimum requirement, we have project inheritance part where we include our "dependencies", plugin's list, plugin's configurations and resources.  
-![](https://github.com/MSrica/sCrypto/blob/main/documentation/pictures/pom2.png)
+* version - the version of the artifact under the specified group
+
+<p align="center">
+    <img src="https://github.com/MSrica/sCrypto/blob/main/documentation/pictures/pom1.png" width="400">
+</p>
+
+After the minimum requirement, we have project inheritance part where we include our "dependencies", plugin's list, plugin's configurations and resources.
+ 
+<p align="center">
+    <img src="https://github.com/MSrica/sCrypto/blob/main/documentation/pictures/pom2.png" width="400">
+</p>
 
 # Usage
-The reason why we choose to work with Maven is so our building tree can be as clean as possible as shown on picture below.   
-![](https://github.com/MSrica/sCrypto/blob/main/documentation/pictures/sCrypto_tree.png)  
+The reason why we choose to work with Maven is so our building tree can be as clean as possible as shown on picture below.
+
+<p align="center">
+    <img src="https://github.com/MSrica/sCrypto/blob/main/documentation/pictures/sCrypto_tree.png" width="400">
+</p>
+
 Also it saved us a lot of work including binance-api and JavaFX modules by just adding them to the our project POM.XML file. Furthermore, when executing a task or goal, Maven looks for the POM in the current directory. It reads the POM, gets the needed configuration information, then executes the goal.
