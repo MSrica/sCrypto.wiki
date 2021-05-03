@@ -18,7 +18,7 @@ First, the client must be set up with authentication.
 In nodeJS that will look like:
 
 ```
-const client = taapi.client(//here place oyour taapi.io key);
+const client = taapi.client("YOUR_API_KEY");
 ```
 Then you need to provide the information of the desired technical indicator in the following format:
 ```
