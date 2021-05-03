@@ -25,7 +25,7 @@ BinanceApiClientFactory factory = BinanceApiClientFactory.newInstance("API-KEY",
 BinanceApiRestClient client = factory.newRestClient(); 
 ```
 
-Keep a local cache of bids/asks for a symbol:
+**Keep a local cache of bids/asks for a symbol:**
 
 ``` 
 new CandlesticksCache("ETHBTC", CandlestickInterval.ONE_MINUTE); 
