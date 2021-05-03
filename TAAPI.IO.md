@@ -7,11 +7,11 @@ The reason we have chosen Taapi is that it provides very useful information and 
 
 # Installation
 1. Install NodeJS - [Node.JS](https://nodejs.org/en/)
-2. Open Command Prompt (CMD) and paste the following commands (in the directory where you wish to implement Taapi.io):
+2. Open Command Prompt or terminal and paste the following commands (in the directory where you wish to implement Taapi.io):
     * `npm init -f`
     * `npm install taapi --save`
 3. Run the script!
-    * `node taapiConnector.js`
+    * `node index.js`
 
 # Usage
 First, the client must be set up with authentication. 
