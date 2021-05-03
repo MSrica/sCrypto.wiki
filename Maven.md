@@ -16,21 +16,33 @@ The minimum requirement for a POM are the following:
 * artifactId - the id of the artifact (project)
 * version - the version of the artifact under the specified group
 
-<p align="center">
-    <img src="https://github.com/MSrica/sCrypto/blob/main/documentation/pictures/pom1.png" width="400">
-</p>
+```
+<modelVersion>4.0.0</modelVersion>
+
+<groupId>org.scrypto</groupId>
+<artifactId>sCrypto</artifactId>
+<version>0.1.0.</version>
+```
 
 After the minimum requirement, we have project inheritance part where we include our "dependencies", plugin's list, plugin's configurations and resources.
  
-<p align="center">
-    <img src="https://github.com/MSrica/sCrypto/blob/main/documentation/pictures/pom2.png" width="400">
-</p>
+
 
 # Usage
 The reason why we choose to work with Maven is so our building tree can be as clean as possible as shown on picture below.
 
-<p align="center">
-    <img src="https://github.com/MSrica/sCrypto/blob/main/documentation/pictures/sCrypto_tree.png" width="400">
-</p>
+```
+<dependency>
+    <groupId>com.binance.api</groupId>
+    <artifactId>binance-api-client</artifactId>
+    <version>1.0.1</version>
+</dependency>
+<dependency>
+    <groupId>orf.openjfx</groupId>
+    <artifactId>javafx-graphics</artifactId>
+    <version>11</version>
+    <scope>test</scope>
+</dependency>
+```
 
 Also it saved us a lot of work including binance-api and JavaFX modules by just adding them to the our project POM.XML file. Furthermore, when executing a task or goal, Maven looks for the POM in the current directory. It reads the POM, gets the needed configuration information, then executes the goal.
