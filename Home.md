@@ -4,6 +4,7 @@
 The goal is to create a bot that trades cryptocurrency while profiting. The bot needs to:
 * recognize buying and selling opportunities
 * receive information from TAPPI.IO
+* receive information from binance-java-api
 * communicate with the user database
 * communicate with the trades history database
 * have an intuitive graphical user interface
