@@ -20,5 +20,7 @@
 The fix can be found here in the docs: [JavaFX with IntelliJ docs](https://openjfx.io/openjfx-docs/#IDE-Intellij) 
 
 Or in video format on YouTube: [JavaFX with IntelliJ YT](https://www.youtube.com/watch?v=BHj6zbH3inI&t=523s)
+
+Afterwards, we avoided this by including JavaFX library as Maven dependency.
   
   
