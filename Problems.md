@@ -1,0 +1,16 @@
+# Solved problems
+
+
+## TAAPI.IO API-key
+
+Not always does problem have to be big and complex to cause time loss, and we can see that in solving [this](https://github.com/MSrica/sCrypto/commit/7b24fcaa1b520b3f97b51985ba164d931c958ca0) commit. It took us few hours to figure out why on one computer it works and on other two it does not. We weren't getting any specific errors or warnings, so we started debugging it. We realized that one of us is using Windows and other two Linux, so we went in that direction. Somehow we came to an idea to compare our API keys in "key.txt" file (after some thinking this doesn't make any sense..). Difference couldn't be seen with a naked eye, but we still somehow suspected that the only possible problem could be that API key was on Windows was different then on Linux. Test code was written to compare both keys, and it turned out they are not the same. 
+
+Fix for that was implemented shortly after the discovery, but the thing is. While writing this part, I realized that that problem occurred only because "key.txt" was written on and uploaded from Windows to Github by mistake, meaning that if there are any Linux users of sCrypto after finishing it, and they copy the API key to "key.txt" then will never get the additional "\n", so 
+
+```
+if (process.platform === 'linux') {
+    key = key.replace('\n', '');
+}
+```
+
+never gets executed. Nice way to lose a few hours.
