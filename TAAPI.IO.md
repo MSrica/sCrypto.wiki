@@ -6,7 +6,7 @@ Taapi.io provides data from multiple cryptocurrency exchange sites, including Bi
 The reason we have chosen Taapi is that it provides very useful information and indicators about a number of cryptocurrencies. It's quite easy to implement and use. It can be implemented in many programming languages, but we've chosen nodeJS because we found it to be the most simple way.
 
 # Installation
-1. Install NodeJS - [Node.JS](https://nodejs.org/en/)
+1. Install [Node.JS](https://nodejs.org/en/)
 2. Open Command Prompt or terminal and paste the following commands (in the directory where you wish to implement Taapi.io):
     * `npm init -f`
     * `npm install taapi --save`
