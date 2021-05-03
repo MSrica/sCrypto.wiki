@@ -16,6 +16,7 @@ The minimum requirement for a POM are the following:
 * artifactId - the id of the artifact (project)
 * version - the version of the artifact under the specified group
 
+
 ```
 <modelVersion>4.0.0</modelVersion>
 
@@ -29,7 +30,7 @@ After the minimum requirement, we have project inheritance part where we include
 
 
 # Usage
-The reason why we choose to work with Maven is so our building tree can be as clean as possible as shown on picture below.
+The reason why we choose to work with Maven is so our building tree can be as clean as possible as shown below.
 
 ```
 <dependency>
