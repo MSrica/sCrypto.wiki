@@ -39,10 +39,12 @@ Afterwards, we avoided this by including JavaFX library as Maven dependency.
 Connection the database with the GUI was a smooth process. The database was projected to be easily implemented, with implemented feedback for the user to view on the interface.
 
   ### Main issues
-Communication considering the integration of the strategy part with the GUI didn't run smoothly and so the integration is not even remotely optimal. A lot of issues weren't handled and the user gets zero feedback on any occurrences that transpire in the background. All of this was caused, as mentioned, by the lack of communication and no forethought on the strategy part of the project (it was projected to suit manual use with console feedback, while no actual feedback is given to the program itself).
+1. Communication considering the integration of the strategy part with the GUI didn't run smoothly and so the integration is not even remotely optimal. A lot of issues weren't handled and the user gets zero feedback on any occurrences that transpire in the background. All of this was caused, as mentioned, by the lack of communication and no forethought on the strategy part of the project (it was projected to suit manual use with console feedback, while no actual feedback is given to the program itself).
 
-Also, the strategy part of the project didn't handle closing the binance client, nor terminating any process automatically, which forced e to implement a System.exit() function on logout (logs the user out, but also closes the entire program, forcing the client to close). 
+2. Also, the strategy part of the project didn't handle closing the binance client, nor terminating any process automatically, which forced me to implement a System.exit() function on logout (logs the user out, but also closes the entire program, forcing the client to close). 
 
-Another issue, considering just the GUI, was finding examples and finished, pre-made packages that contain any usage documentation or clarification. One example would be the custom chart package (ultimately not used in the project) and many other community-made packages that I tried out and couldn't properly implement for our needs.
+3. Considering the GUI, an enormous problem was finding examples and finished, pre-made packages that contain any usage documentation or clarification. One example would be the custom chart package (ultimately not used in the project) and many other community-made packages that I tried out and couldn't properly implement for our needs.
+
+4. Considering the sheer amount of computing power and memory the whole project requires, the idea of outputting as much information to the user in a GUI-console hybrid turned out to cause staggering/lagging of the entire window.
   
   
